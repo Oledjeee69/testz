@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Специальное предложение — HAVAL</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/fancybox@3.5.7/dist/jquery.fancybox.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header header--over-hero">
+    <div class="container header__inner">
+      <a class="logo" href="#">HAVAL</a>
+      <nav class="nav" aria-label="Основное меню">
+        <a class="nav__link" href="#promo">Акция</a>
+        <a class="nav__link" href="#gallery">Модели</a>
+        <a class="nav__link" href="#timer">Таймер</a>
+      </nav>
+      <a class="btn btn--outline header__cta js-open-callback" href="javascript:;">Заказать звонок</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="hero__grid-lines" aria-hidden="true"></div>
+      <div class="container hero__shell">
+        <div class="hero__content">
+          <p class="hero__eyebrow">Ограниченная серия</p>
+          <h1 class="hero__title">
+            Выгода до
+            <span class="hero__title-accent">500&nbsp;000&nbsp;₽</span>
+            <span class="hero__title-sub">на новый кроссовер</span>
+          </h1>
+          <p class="hero__lead">Зафиксируем цену, подберём комплектацию и расскажем об условиях кредита — оставьте заявку сегодня.</p>
+
+          <div class="hero__stats" aria-label="Условия кредита">
+            <div class="hero__stat">
+              <span class="hero__stat-value">0%</span>
+              <span class="hero__stat-label">первый взнос</span>
+            </div>
+            <div class="hero__stat hero__stat--highlight">
+              <span class="hero__stat-value">от 8&nbsp;900&nbsp;₽</span>
+              <span class="hero__stat-label">в месяц по кредиту</span>
+            </div>
+          </div>
+          <p class="hero__disclaimer">* Расчёт носит ознакомительный характер</p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary btn--lg js-open-callback" href="javascript:;">Получить предложение</a>
+            <a class="btn btn--ghost btn--lg" href="#gallery">Смотреть модели</a>
+          </div>
+        </div>
+
+        <div class="hero__media" aria-hidden="true">
+          <div class="hero__media-glow"></div>
+          <img
+            class="hero__car"
+            src="https://www.major-auto.ru/cars_images/1916509/2D/medium/1916509_1_2559766_15881926.jpg"
+            width="960"
+            height="540"
+            alt=""
+            decoding="async"
+            fetchpriority="high">
+        </div>
+      </div>
+      <div class="hero__fade" aria-hidden="true"></div>
+    </section>
+
+    <section class="promo" id="promo">
+      <div class="container">
+        <div class="promo__top">
+          <div class="promo__text">
+            <h2 class="section-title">Условия акции</h2>
+            <ul class="promo__list">
+              <li>Trade-in с доплатой до 150&nbsp;000&nbsp;₽</li>
+              <li>КАСКО в подарок на первый год</li>
+              <li>Расширенная гарантия 5 лет</li>
+            </ul>
+            <a class="btn btn--primary js-open-callback" href="javascript:;">Оставить заявку</a>
+          </div>
+        </div>
+
+        <div class="promo__timer" id="timer">
+          <p class="promo__timer-title">До окончания акции осталось</p>
+          <div class="promo__timer-scale">
+            <div id="timera98f2b278c3877cf471d545b9729c022" class="promo__timer-mount"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery" id="gallery">
+      <div class="container">
+        <h2 class="section-title section-title--center">Выберите свой стиль</h2>
+        <p class="section-subtitle">Три популярные комплектации — листайте свайпом или стрелками</p>
+        <div class="swiper gallery-swiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <article class="slide-card">
+                <img class="slide-card__img" src="https://iat.ru/uploads/origin/models/2812852/1.jpg" width="1280" height="853" alt="Чёрный кроссовер HAVAL" decoding="async">
+                <div class="slide-card__body">
+                  <h3 class="slide-card__title">Urban Black</h3>
+                  <p class="slide-card__desc">Лаконичный силуэт и тёмная палитра</p>
+                  <a class="btn btn--small btn--primary js-open-callback" href="javascript:;">Узнать цену</a>
+                </div>
+              </article>
+            </div>
+            <div class="swiper-slide">
+              <article class="slide-card">
+                <img class="slide-card__img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Haval_H6_III_IMG001.jpg/1280px-Haval_H6_III_IMG001.jpg" width="1280" height="853" alt="Светлый кроссовер HAVAL" decoding="async">
+                <div class="slide-card__body">
+                  <h3 class="slide-card__title">Highway</h3>
+                  <p class="slide-card__desc">Динамика и комфорт на трассе</p>
+                  <a class="btn btn--small btn--primary js-open-callback" href="javascript:;">Узнать цену</a>
+                </div>
+              </article>
+            </div>
+            <div class="swiper-slide">
+              <article class="slide-card">
+                <img class="slide-card__img" src="https://www.major-auto.ru/cars_images/1916509/2D/medium/1916509_1_2559766_15881926.jpg" width="1280" height="960" alt="Красный HAVAL H6 Sport" decoding="async">
+                <div class="slide-card__body">
+                  <h3 class="slide-card__title">Sport Red</h3>
+                  <p class="slide-card__desc">Акцент на характере и энергии</p>
+                  <a class="btn btn--small btn--primary js-open-callback" href="javascript:;">Узнать цену</a>
+                </div>
+              </article>
+            </div>
+          </div>
+          <div class="swiper-button-prev gallery-swiper__prev" aria-label="Предыдущий слайд"></div>
+          <div class="swiper-button-next gallery-swiper__next" aria-label="Следующий слайд"></div>
+          <div class="swiper-pagination gallery-swiper__pagination"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-strip">
+      <div class="container cta-strip__inner">
+        <p class="cta-strip__text">Готовы забронировать автомобиль по акционной цене?</p>
+        <a class="btn btn--light js-open-callback" href="javascript:;">Перезвоните мне</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="footer__copy">Информация на странице не является публичной офертой.</span>
+      <a class="footer__mail" href="mailto:html.vacancy@sinoby.ru">html.vacancy@sinoby.ru</a>
+    </div>
+  </footer>
+
+  <div id="modal-callback" class="modal-form" style="display: none;">
+    <div class="modal-form__inner">
+      <button type="button" class="modal-form__close js-modal-close" aria-label="Закрыть"></button>
+      <h2 class="modal-form__title">Заявка на звонок</h2>
+      <p class="modal-form__hint">Укажите номер — менеджер перезвонит в течение 15 минут в рабочее время.</p>
+      <form class="modal-form__form" action="#" method="post" id="callback-form-el">
+        <label class="modal-form__label" for="phone-input">Телефон</label>
+        <div class="phone-field">
+          <span class="phone-field__flag" aria-hidden="true" title="Россия">
+            <svg class="phone-field__flag-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 16" width="24" height="16">
+              <rect width="24" height="5.33" fill="#fff"/>
+              <rect y="5.33" width="24" height="5.34" fill="#0039a6"/>
+              <rect y="10.67" width="24" height="5.33" fill="#d52b1e"/>
+            </svg>
+          </span>
+          <input class="modal-form__input phone-field__input" type="tel" id="phone-input" name="phone" placeholder="+7 (___) ___-__-__" value="+7 (" inputmode="tel" autocomplete="tel" maxlength="18" required>
+        </div>
+        <button class="btn btn--primary btn--block modal-form__submit" type="submit">Отправить</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@fancyapps/fancybox@3.5.7/dist/jquery.fancybox.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://megatimer.ru/timer/timer.min.js?v=1"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
